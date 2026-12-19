@@ -3,7 +3,7 @@
  ### [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
 
 <h2>Description</h2>
-This project takes a in-depth look at ServiceNow program and specifically the ticket system functionality. We will learn how to create tickets, assign tickets, set priorities, rules for automation, categories, uderstand SLAs, etc. If you want to progress in your IT journey, a ticketing homelab like this one is a perfect place to start to build fundamentals which you will need for professional settings. Thank you for visiting and lets get into it!
+This project takes a in-depth look at ServiceNow program and specifically the ticket system functionality. We will learn how to create tickets, assign tickets, set priorities, rules for automation, categories, understand SLAs, etc. If you want to progress in your IT journey, a ticketing homelab like this one is a perfect place to start to build fundamentals which you will need for professional settings. Thank you for visiting and lets get into it!
 <br />
 
 <h2>Environments Used </h2>
@@ -19,27 +19,27 @@ To start off, visit https://signon.servicenow.com/x_snc_sso_auth.do?pageId=login
 <img src="https://i.imgur.com/8oQGUn6.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Open Server Manager and go thru 'Add roles and features' and select Active Directory services from there. After that process, click on the flag in the top right of Server Manager to make this a domain controller. Make sure to 'Add a new forest'. Name your Active Directory Domain.  <br/>
+TALK ABOUT: CREATING ASSIGNMENT GROUPS: Service Desk, Desktop Support, Infrastructure, and Security  <br/>
 <img src="https://i.imgur.com/daRAB2H.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Configure DHCP for our Domain Controller. This server need to have static IP via NAT. DHCP is not recommended for servers since a dynamic IP address can mess up communication to clients. We are gonna want to utilize NAT(Network Address Translation) give to us a private IP that is translated to public IP to communicate with internet. We do this by going to the edit tab on the top, Virtual Network Editor, finding the NAT Subnet address. We will use 127.0.0.1 as the Preferred DNS, since our Domain Controller is our main Active Directory server and we want it to loop back to itself.   <br/>
+TALK ABOUT: CREATING USERS, GIVING ROLES, CHANGING STATE, ASSIGNING PRIORITY, AND ATTACHING COMMENTS/SLA   <br/>
 <img src="https://i.imgur.com/GvyHNMm.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-This will be what our networking set up will look like. We want an external facing NIC for the internet and an internal facing NIC for communicating on internal subnet with Client01. Installing RAS(Remote Access Server) on our Server Manager will allow Client01 to get internet via the pathing that we have set up:  <br/>
+TALK ABOUT: TICKET ASSIGNMENT AND ESCALATION/RESOLVING A TICKET  <br/>
 <img src="https://i.imgur.com/gH3iV3e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Adding our Client01 machine to our Active Directory:  <br/>
+TALK ABOUT INTERACTION UPGRADING TO INCIDENT  <br/>
 <img src="https://i.imgur.com/dCvx4C2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Here in Active Directory Users and Computers, we can search MyDomain.int for specific users and unlock their accounts if they get locked out and can also configure password settings here like requiring user to change their password upon logging in:  <br/>
+TALK ABOUT: KNOWLEDGE MANAGEMENT BASE: Show how to create article  <br/>
 <img src="https://i.imgur.com/RG42pd6.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Right Clicking MyDomain.int on the left hand side, we can search the entire domain for the user with Find Users, Contacts, and Groups. Right clicking on their name upon search, we can choose to Reset Password, this allows administrators to set a temporary password and require the user to change it to their own personal password after logging in:  <br/>
+TALK ABOUT: Service Catalog and Request Fulfillment  <br/>
 <img src="https://i.imgur.com/sV3Ybi2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
  <br />
 <br />
@@ -55,7 +55,7 @@ Accessing Group Policy Managment from within Server Manager, we can right click 
 <img src="https://i.imgur.com/kLDrdAf.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
- Thank you for checking out my Active Directory Homelab! For a more in depth look, check out my youtube video for this project.  <br/>
+ Thank you for checking out my ServiceNow Ticketing Homelab! For a more in depth look, check out my youtube video for this project.  <br/>
 <br />
 <br />
 </p>
