@@ -39,16 +39,16 @@ After helping the user with the problem, we will want to resolve the ticket. Thi
 <img src="https://i.imgur.com/PcV8a9e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-The Knowledge Base is a place for publishing troubleshooting articles that technicians and employees can reference when needed. To get there, we will search in filters for 'Knowledge'. Here, we will click Actions, then click Create Article. Here we can choose between Standard and Known Error Article. Standard is for information only. Know error is for documenting specific incidents.    <br/>
+The Knowledge Base is a place for publishing troubleshooting articles that technicians and employees can reference when needed. To get there, we will search in filters for 'Knowledge'. Here, we will click Actions, then click Create Article. Here we can choose between Standard and Known Error Article. Standard is for information only. Know error is for documenting specific incidents. After, a supervisor will go to Knowledge Center and look that what you create and decide Approval and decide to publish.    <br/>
 <img src="https://i.imgur.com/tfg34xX.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
  <br />
 <br />
-TALK ABOUT: Service Catalog and Request Fulfillment  <br/>
-<img src="https://i.imgur.com/MYo4gT3.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Change Tickets, which are done by local IT/Admins that affects the current infrastructure. This could be changing a network device. This ticket requires approval for change to occur. It is for documenting/tracking changes to devices. To find this, go to All tab, and search exactly 'change_request.list'. This will pull up the Change Requests for new devices. Clicking on New on the top right, it shows us different templates we can use for our own situation. For our example, we will just go with Normal. After filling out necessary information, such as Justification, Implementation Plan, Risk and impact analysis, Backout Plan, and Test Plan, we can go to 'Closure Information' to say if it was successful. Here we have an example scenario, that would be a possible scenario in a real work environment: <br/>
+<img src="https://i.imgur.com/nsxTghA.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
- TALK ABOUT: Running and Creating Reports  <br/>
-<img src="https://i.imgur.com/MYo4gT3.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+ In order to run a report on tickets that have been resolved, we go to Self Service, Dashboards, Create dashboard. Here as example, we named it 'Ticket Count'. We can add elements like lists and vertical bar charts and classify the data by prioity level for example. Reports allow us to create a visual of the work that has been done.   <br/>
+<img src="https://i.imgur.com/JUuEZMi.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
  Thank you for checking out my ServiceNow Ticketing Homelab! For a more in depth look, check out my youtube video for this project.  <br/>
