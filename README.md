@@ -39,20 +39,12 @@ After helping the user with the problem, we will want to resolve the ticket. Thi
 <img src="https://i.imgur.com/PcV8a9e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TALK ABOUT: Service Catalog and Request Fulfillment  <br/>
+The Knowledge Base is a place for publishing troubleshooting articles that technicians and employees can reference when needed.  <br/>
 <img src="https://i.imgur.com/sV3Ybi2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
  <br />
 <br />
-Security Groups allow us to assign user right and permissions when it comes to shared resources access, and file/folder permissions. For good practice, create a Security Group called 'IT Group', within your desired OU, create a Test Folder on desktop, go to folder properties, and there in Security tab, you can add IT Group as a group with permissions to this folder. Here you can decide specfic permission levels like Full control, Modify, Read, etc.  <br/>
+TALK ABOUT: Service Catalog and Request Fulfillment  <br/>
 <img src="https://i.imgur.com/MYo4gT3.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Sharing Folders on a Network Drive is essential in the workspace. You can use server manager to do this or directly in File Explorer. Go thru This PC, C: drive, adding a folder, going into Properties, Sharing:  <br/>
-<img src="https://i.imgur.com/3FoUdL0.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Accessing Group Policy Managment from within Server Manager, we can right click our domain and create new GPOs such as Setting Strong Password Policy, Drive Mapping, Setting a Desktop Wallpaper, Restricting Access to Control Panel, Restricting use of USB storage and so much more. Finding each of these settings to change will depend on its type: Computer Configuration and User Configuration. Computer Config will apply to only local computers, User Config will apply only to users. Policies cannot be changed by users, while Preferences can be:  <br/>
-<img src="https://i.imgur.com/kLDrdAf.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
  Thank you for checking out my ServiceNow Ticketing Homelab! For a more in depth look, check out my youtube video for this project.  <br/>
