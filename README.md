@@ -27,15 +27,15 @@ Here we will create an example user 'Michael Williams'. He will belong to the IT
 <img src="https://i.imgur.com/pCNpbzF.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TALK ABOUT: CHANGING STATE, ASSIGNING PRIORITY, AND ATTACHING COMMENTS/ TICKET ASSIGNMENT AND ESCALATION/RESOLVING A TICKET  <br/>
+Our example User, Carla Humble, submits a ticket about a problem she is having with accessing the shared network folder. In this page, we can give category, assign priority: via impact and urgency, and give assignemnt group, so the ticket goes to the right department to resolve the issue. A description is given for context, and below that Comments can be added that will be emailed to the User for updates on the situation. There is also a Work Notes option for coworkers to see about the ticket.  <br/>
 <img src="https://i.imgur.com/qwJdNem.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-SLA. TALK ABOUT INTERACTION UPGRADING TO INCIDENT  <br/>
+SLAs(Service Level Agreements) are formal agreements that outline the expected level of service from a provider, defining metrics such as response time, as shown here. This is critical for ensuring quality service. In tandem with the priority level, it gives a time frame to resolve the ticket.  <br/>
 <img src="https://i.imgur.com/FrOpXjT.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TALK ABOUT: KNOWLEDGE MANAGEMENT BASE: Show how to create article  <br/>
+TALK ABOUT INTERACTION UPGRADING TO INCIDENT ESCALATION/RESOLVING A TICKET TALK ABOUT: KNOWLEDGE MANAGEMENT BASE: Show how to create article  <br/>
 <img src="https://i.imgur.com/RG42pd6.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
