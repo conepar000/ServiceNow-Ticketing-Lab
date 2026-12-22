@@ -35,8 +35,8 @@ SLAs(Service Level Agreements) are formal agreements that outline the expected l
 <img src="https://i.imgur.com/FrOpXjT.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TALK ABOUT INTERACTION UPGRADING TO INCIDENT ESCALATION/RESOLVING A TICKET TALK ABOUT: KNOWLEDGE MANAGEMENT BASE: Show how to create article  <br/>
-<img src="https://i.imgur.com/RG42pd6.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+After helping the user with the problem, we will want to resolve the ticket. This will be done by filling out the Resolution Information, containing the code and the notes involved with the fix. This will need to be filled out in order to finally resolve the ticket via the top right 'resolve' button on this page. This resolution information can also be added to the knowledge management base, which we will now take a look at.  <br/>
+<img src="https://i.imgur.com/PcV8a9e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 TALK ABOUT: Service Catalog and Request Fulfillment  <br/>
