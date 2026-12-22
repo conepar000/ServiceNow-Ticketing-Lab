@@ -19,20 +19,20 @@ To start off, visit https://signon.servicenow.com/x_snc_sso_auth.do?pageId=login
 <img src="https://i.imgur.com/8oQGUn6.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TALK ABOUT: CREATING ASSIGNMENT GROUPS: Service Desk, Desktop Support, Infrastructure, and Security  <br/>
-<img src="https://i.imgur.com/daRAB2H.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Creating assignment groups is a great way to make granualar organization within an organization. Here, we will have an example company: HTS: HoustonTech Solutions. It will have 4 major groups: Service Desk, dealing with Tier 1 initial triage of ticket. Desktop Support, which is tier 2 helping with software, hardware, and endpoint management. Infrastructue will deal with Active Directory, network and user admin incidents. Lastly, the Security group will handle security incidents and suspicious activity.  <br/>
+<img src="https://i.imgur.com/y0G1MeJ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TALK ABOUT: CREATING USERS, GIVING ROLES, CHANGING STATE, ASSIGNING PRIORITY, AND ATTACHING COMMENTS/SLA   <br/>
-<img src="https://i.imgur.com/GvyHNMm.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Here we will create an example user 'Michael Williams'. He will belong to the IT department and his group will be service desk, so that any tickets assigned to that group, he will get. Next, we will go to the bottom tab, Roles, Edit, and add 'itil', which contains Incident Tracking Capabilities that give him full access to the responsibilities of IT Service Desk job.   <br/>
+<img src="https://i.imgur.com/pCNpbzF.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TALK ABOUT: TICKET ASSIGNMENT AND ESCALATION/RESOLVING A TICKET  <br/>
-<img src="https://i.imgur.com/gH3iV3e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+TALK ABOUT: CHANGING STATE, ASSIGNING PRIORITY, AND ATTACHING COMMENTS/ TICKET ASSIGNMENT AND ESCALATION/RESOLVING A TICKET  <br/>
+<img src="https://i.imgur.com/qwJdNem.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TALK ABOUT INTERACTION UPGRADING TO INCIDENT  <br/>
-<img src="https://i.imgur.com/dCvx4C2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+SLA. TALK ABOUT INTERACTION UPGRADING TO INCIDENT  <br/>
+<img src="https://i.imgur.com/FrOpXjT.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 TALK ABOUT: KNOWLEDGE MANAGEMENT BASE: Show how to create article  <br/>
