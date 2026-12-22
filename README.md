@@ -39,11 +39,15 @@ After helping the user with the problem, we will want to resolve the ticket. Thi
 <img src="https://i.imgur.com/PcV8a9e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-The Knowledge Base is a place for publishing troubleshooting articles that technicians and employees can reference when needed.  <br/>
-<img src="https://i.imgur.com/sV3Ybi2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+The Knowledge Base is a place for publishing troubleshooting articles that technicians and employees can reference when needed. To get there, we will search in filters for 'Knowledge'. Here, we will click Actions, then click Create Article. Here we can choose between Standard and Known Error Article. Standard is for information only. Know error is for documenting specific incidents.    <br/>
+<img src="https://i.imgur.com/tfg34xX.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
  <br />
 <br />
 TALK ABOUT: Service Catalog and Request Fulfillment  <br/>
+<img src="https://i.imgur.com/MYo4gT3.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+ TALK ABOUT: Running and Creating Reports  <br/>
 <img src="https://i.imgur.com/MYo4gT3.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
